@@ -30,23 +30,17 @@ public class PlayerMovment : MonoBehaviour
         transform.Translate(new Vector3(moveInput.x, 0, moveInput.y), Space.Self);
     }
 
-    void RotatePlayer(){
+    void RotatePlayer()
+    {
         Vector2 lookInput = lookControl.action.ReadValue<Vector2>();
-        Vector3 eulerAngels = transform.rotation.eulerAngles;
 
-        xRotation -= lookInput.x * rotationSpeed;
-        yRotation += lookInput.y * rotationSpeed;
-        xRotation = Mathf.Clamp(xRotation, -90, 90);
+        yRotation += lookInput.x * rotationSpeed;
+        xRotation -= lookInput.y * rotationSpeed;
+        xRotation = Mathf.Clamp(xRotation, -90f, 90f);
 
-        eulerAngels.x = xRotation;
-        eulerAngels.y = yRotation;
+        transform.rotation = Quaternion.Euler(0f, yRotation, 0f);
 
-        transform.rotation = Quaternion.Euler(eulerAngels);
-
-        Vector3 newCameraRotation = transform.rotation.eulerAngles;
-        newCameraRotation.x = 0;
-        newCameraRotation.y = 0;
-        cameraTransform.rotation = quaternion.Euler(newCameraRotation);
+        cameraTransform.localRotation = Quaternion.Euler(xRotation, 0f, 0f);
     }
 
     void Update(){
