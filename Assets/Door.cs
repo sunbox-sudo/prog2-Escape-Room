@@ -6,12 +6,10 @@ public class Door : MonoBehaviour
 
     [SerializeField] bool trigger = false;
     [SerializeField] bool isOpen = false;
-
-    void Update()
+    public void ChangeState()
     {
-        if (trigger == false)
-        { 
-        }
-        
+        isOpen = !isOpen;
+        Debug.Log("Door is now " + (isOpen ? "open" : "closed"));
     }
+
 }
