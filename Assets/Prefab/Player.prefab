@@ -150,10 +150,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f2828080a0b8fb74e829fb72801b0000, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerInteract
-  maxRangeZ: 5
-  ofset: {x: 0, y: 0, z: 0}
+  maxRange: 3
   cameraTransform: {fileID: 2735295593752969050}
-  Controls: {fileID: 1781555164194001046, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  controls: {fileID: 1781555164194001046, guid: 052faaac586de48259a63d0c4782560b, type: 3}
 --- !u!1 &270298983047151987
 GameObject:
   m_ObjectHideFlags: 0
@@ -206,8 +205,9 @@ MonoBehaviour:
   moveControl: {fileID: -1680190386980627800, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   lookControl: {fileID: -5630151704836100654, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   cameraTransform: {fileID: 2735295593752969050}
-  moveSpeed: 6
-  rotationSpeed: 6
+  rb: {fileID: 4552864150947902083}
+  moveSpeed: 734
+  rotationSpeed: 3
 --- !u!136 &1835633978157057569
 CapsuleCollider:
   m_ObjectHideFlags: 0
@@ -228,9 +228,9 @@ CapsuleCollider:
   m_Enabled: 1
   serializedVersion: 2
   m_Radius: 0.5
-  m_Height: 2
+  m_Height: 1.9
   m_Direction: 1
-  m_Center: {x: 0, y: 9, z: 0}
+  m_Center: {x: 0, y: 0.9, z: 0}
 --- !u!54 &4552864150947902083
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -456,7 +456,7 @@ BoxCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
