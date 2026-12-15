@@ -212,7 +212,7 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 283781774926665096, guid: 0c1f9e56ad9ee3842891f9ba29467ae0, type: 3}
   m_PrefabInstance: {fileID: 796528924304248009}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &350276709
+--- !u!114 &350276714
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -221,10 +221,10 @@ MonoBehaviour:
   m_GameObject: {fileID: 350276704}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 73cf44378da5ba246ab61d240506b042, type: 3}
+  m_Script: {fileID: 11500000, guid: 94a6eb068756d9944a72af1129196a46, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Button
-  buttonPressed:
+  m_EditorClassIdentifier: Assembly-CSharp::objectInteract
+  action:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 170393897}
@@ -988,7 +988,7 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 283781774926665096, guid: 0c1f9e56ad9ee3842891f9ba29467ae0, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 350276709}
+      addedObject: {fileID: 350276714}
   m_SourcePrefab: {fileID: 100100000, guid: 0c1f9e56ad9ee3842891f9ba29467ae0, type: 3}
 --- !u!1001 &6606484441831969173
 PrefabInstance:
