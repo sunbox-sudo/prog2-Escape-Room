@@ -11,9 +11,10 @@ public class PlayerMovment : MonoBehaviour
     [SerializeField] private InputActionReference moveControl;
     [SerializeField] private InputActionReference lookControl;
     [SerializeField] private Transform cameraTransform;
+    [SerializeField] private Rigidbody rb;
 
     [Header("Settings")]
-    [Range(0, 15)]
+    [Range(0, 1000)]
     [SerializeField] private float moveSpeed;
     [Range(0, 15)]
     [SerializeField] private float rotationSpeed;
@@ -27,7 +28,8 @@ public class PlayerMovment : MonoBehaviour
     void MovePlayer(){
         Vector2 moveInput = moveControl.action.ReadValue<Vector2>();
         moveInput *= moveSpeed * Time.deltaTime;
-        transform.Translate(new Vector3(moveInput.x, 0, moveInput.y), Space.Self);
+        Vector3 newData = (moveInput.y * transform.forward) + (moveInput.x * transform.right);
+        rb.linearVelocity = newData;
     }
 
     void RotatePlayer()
