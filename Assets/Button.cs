@@ -6,7 +6,7 @@ public class Button : MonoBehaviour
 {
     public UnityEvent buttonPressed;
 
-    public void Press()
+    public void ActivateButton()
     {
         buttonPressed.Invoke();
     }
